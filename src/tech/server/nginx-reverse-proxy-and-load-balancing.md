@@ -1,6 +1,7 @@
 ---
 title: Nginx 反向代理与负载均衡配置说明
 icon: server
+order: 4
 
 date: 2026-05-11
 category:

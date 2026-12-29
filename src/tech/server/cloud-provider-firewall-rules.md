@@ -1,6 +1,7 @@
 ---
 title: 云服务商防火墙配置规则
 icon: shield-halved
+order: 7
 date: 2026-06-17
 category:
   - 技术笔记

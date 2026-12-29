@@ -1,6 +1,7 @@
 ---
 title: Nginx 反向代理 + Certbot 自动签发 SSL 证书全流程
 icon: shield-halved
+order: 6
 date: 2026-05-26
 category:
   - 技术笔记

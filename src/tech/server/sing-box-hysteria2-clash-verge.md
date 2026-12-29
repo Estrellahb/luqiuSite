@@ -1,6 +1,7 @@
 ---
 title: Sing-Box Hysteria2 服务端与 Clash Verge 客户端配置
 icon: server
+order: 8
 date: 2026-06-17
 category:
   - 技术笔记

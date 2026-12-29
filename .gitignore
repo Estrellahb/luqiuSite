@@ -18,3 +18,5 @@ skills-lock.json
 /data/raw/
 /backup/
 .omo/
+
+__pycache__/

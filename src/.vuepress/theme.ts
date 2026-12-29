@@ -72,6 +72,7 @@ export default hopeTheme({
 
     slimsearch: {
       indexContent: true,
+      worker: "slimsearch.worker.v2.js",
     },
 
     components: {
