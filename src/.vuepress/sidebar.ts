@@ -145,7 +145,17 @@ export default sidebar({
       ],
     },
   ],
-  "/life/": ["/life/"],
+  "/life/": [
+    {
+      text: "生活分享",
+      icon: "mug-hot",
+      children: [
+        "/life/",
+        "/life/ai-2026-annual-review",
+        "/life/solo-trip-nanjing-hangzhou",
+      ],
+    },
+  ],
   "/anime/": ["/anime/"],
   "/projects/": [
     {
