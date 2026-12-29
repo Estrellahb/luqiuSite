@@ -6,7 +6,15 @@ article: false
 
 # 项目展示
 
-记录已经完成或持续维护的个人开源项目与工程工作流。
+记录已经完成或持续维护的个人开源项目、互动小玩具与工程工作流。
+
+## 互动演示
+
+### [星月魔女 Live2D Studio](/projects/witch-live2d-studio)
+
+基于单张设定图拆出 50 层像素级透明部件打造的零 SDK 浏览器端 WebGL2 2.5D Live2D 互动工作台，支持多段摆锤物理、纯本地离线 MediaPipe ARKit 52 面捕、TTS 语音口型与图层检视导出——已直接挂在服务器上，点开网页就能玩。
+
+[查看项目介绍](/projects/witch-live2d-studio) · [直接在线体验](https://www.mirekita.site/witch-live2d/)
 
 ## AI 工程系统
 

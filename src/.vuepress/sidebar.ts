@@ -153,6 +153,7 @@ export default sidebar({
       icon: "code",
       children: [
         "/projects/",
+        "/projects/witch-live2d-studio",
         "/projects/videoqa-workflow-suite",
         "/projects/personal-development-workflow",
         "/projects/story-video-editing",
