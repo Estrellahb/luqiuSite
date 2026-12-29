@@ -113,6 +113,8 @@ export default sidebar({
       icon: "server",
       collapsible: true,
       children: [
+        "/tech/server/tencent-cloud-server-beginner-guide",
+        "/tech/server/hysteria2-reality-trojan-bbr-smux",
         "/tech/server/tencent-cloud-domain-to-cloudflare",
         "/tech/server/nginx-reverse-proxy-and-load-balancing",
         "/tech/server/cloudflare-free-ssl-certificate",
@@ -151,6 +153,9 @@ export default sidebar({
       icon: "code",
       children: [
         "/projects/",
+        "/projects/videoqa-workflow-suite",
+        "/projects/personal-development-workflow",
+        "/projects/story-video-editing",
         "/projects/what-to-eat-today",
         "/projects/universal-career-planning",
       ],

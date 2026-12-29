@@ -6,7 +6,35 @@ article: false
 
 # 项目展示
 
-记录已经完成或持续维护的个人项目。
+记录已经完成或持续维护的个人开源项目与工程工作流。
+
+## AI 工程系统
+
+### [VideoQA Workflow & Validation Suite](/projects/videoqa-workflow-suite)
+
+面向多模态视频问答（VideoQA）的全链路工程与校验套件（已脱敏公开），涵盖 5 源视频自动采集去重、零 Token SSIM 预筛、批量出题与 R1–R3 难度强化编排、多模型校验引擎、Vue 3 Web 看板队列与飞书 WebSocket 机器人接入。
+
+[查看项目介绍](/projects/videoqa-workflow-suite) · [访问 GitHub](https://github.com/Estrellahb/VQA)
+
+## AI Agent 与工作流
+
+### [个人 AI 研发工作流规范](/projects/personal-development-workflow)
+
+面向个人开发者的端到端 AI 驱动编程工作流规范，以 `AGENTS.md` 为统一调度中枢，通过 00~07 八阶段专属 Skill 与质量门禁串联需求分析、架构选型、PRD、UI/UX 原型（Stitch MCP）、OpenAPI 契约、实现测试与原子提交。
+
+[查看项目介绍](/projects/personal-development-workflow) · [访问 GitHub](https://github.com/Estrellahb/personal-development-workflow)
+
+### [故事视频剪辑工作流](/projects/story-video-editing)
+
+面向 Codex 的可复用故事向视频剪辑 Skill，将未剪辑素材从需求确认、故事链梳理、对白字幕烧录到「视频 + SRT + TXT + 16:9/4:3 双封面」五件套发布交付固化为标准化流程。
+
+[查看项目介绍](/projects/story-video-editing) · [访问 GitHub](https://github.com/Estrellahb/story-video-editing)
+
+### [通用职业规划 Skill](/projects/universal-career-planning)
+
+面向多种 AI Agent 的职业规划工具，可通过访谈、经历盘点、职业方向比较和市场研究生成职业规划报告与行动方案。
+
+[查看项目介绍](/projects/universal-career-planning) · [访问 GitHub](https://github.com/Estrellahb/universal-career-planning)
 
 ## 移动应用
 
@@ -21,11 +49,3 @@ article: false
 项目详情页包含今日推荐、计划与清单、个人中心三张应用截图。
 
 :::
-
-## AI Agent
-
-### [通用职业规划 Skill](/projects/universal-career-planning)
-
-面向多种 AI Agent 的职业规划工具，可通过访谈、经历盘点、职业方向比较和市场研究生成职业规划报告与行动方案。
-
-[查看项目介绍](/projects/universal-career-planning) · [访问 GitHub](https://github.com/Estrellahb/universal-career-planning)
